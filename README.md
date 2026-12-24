@@ -87,8 +87,11 @@ flowchart LR
 
 ## Screenshots
 
-Names and identifiers are masked.
+Names and identifiers are masked. In order: Dashboard, Fleet Ledger, Pool positions, Vessel Journey. Click one to see it full size.
 
-![Fleet Ledger](screens/geofueleu-2-fleet-ledger.png)
-![Pool positions](screens/geofueleu-4-pool-positions.png)
-![Vessel Journey: voyages with their sea and port legs](screens/geofueleu-3-vessel-journey.png)
+<p align="center">
+<a href="screens/geofueleu-1-dashboard.png"><img src="screens/geofueleu-1-dashboard.png" width="49%" alt="Dashboard"></a>
+<a href="screens/geofueleu-2-fleet-ledger.png"><img src="screens/geofueleu-2-fleet-ledger.png" width="49%" alt="Fleet Ledger"></a>
+<a href="screens/geofueleu-4-pool-positions.png"><img src="screens/geofueleu-4-pool-positions.png" width="49%" alt="Pool positions"></a>
+<a href="screens/geofueleu-3-vessel-journey.png"><img src="screens/geofueleu-3-vessel-journey.png" width="49%" alt="Vessel Journey: voyages with their sea and port legs"></a>
+</p>
