@@ -10,6 +10,8 @@ The source code is private. This repository describes the application.
 
 I worked on the application and its quarterly and annual reporting, helped consolidate the DNV, VPS and IMOS data, shaped the Fleet Ledger, Vessel Journey and pool-analysis workflows, and worked on period alignment, data checks and reporting outputs.
 
+**Skills used in this project:** Full-Stack Development · JavaScript · TypeScript (admin function) · Python (pandas) · REST API integration · SQL & Database Design (PostgreSQL) · Authentication & Authorization (admin roles, row-level security) · JWT · OAuth2
+
 ## The problem
 
 - Reporting data was spread across IMOS, DNV and VPS.
@@ -75,7 +77,7 @@ flowchart LR
 - Tables export to Excel, one at a time or as a combined workbook.
 - Master data is limited to administrators.
 
-**Built with:** JavaScript, Python (pandas), Supabase / PostgreSQL, Veslink (IMOS) and DNV Veracity APIs.
+**Built with:** JavaScript, TypeScript, Python (pandas), Supabase / PostgreSQL, Veslink (IMOS) and DNV Veracity APIs.
 
 ## Screenshots
 
