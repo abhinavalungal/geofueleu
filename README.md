@@ -65,5 +65,4 @@ If the voyage download or cleaning step fails, the steps that depend on it are s
 Sensitive values are masked.
 
 ![Fleet Ledger](screens/geofueleu-2-fleet-ledger.png)
-![Vessel Journey](screens/geofueleu-3-vessel-journey.png)
 ![Pool positions](screens/geofueleu-4-pool-positions.png)
