@@ -37,13 +37,7 @@ flowchart LR
 
 If the voyage download or cleaning step fails, the steps that depend on it are skipped, so stale data is never pushed.
 
-### Balance rules
-
-```text
-Net days    = voyage days - off-hire days
-Net CB      = Gross CB - Off-hire CB
-Accrued CB  = Prior CB + Net CB
-```
+### Figures you can trust
 
 - **Clear order of precedence:** a figure entered by an administrator wins, then the DNV or VPS figure, then the voyage data.
 - **Derived is labelled.** A penalty is calculated from FuelEU Article 23 only where none is reported, and is marked as derived.
