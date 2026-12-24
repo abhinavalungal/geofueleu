@@ -79,7 +79,8 @@ flowchart LR
 
 ## Screenshots
 
-Sensitive values are masked.
+Names and identifiers are masked.
 
 ![Fleet Ledger](screens/geofueleu-2-fleet-ledger.png)
 ![Pool positions](screens/geofueleu-4-pool-positions.png)
+![Vessel Journey: voyages with their sea and port legs](screens/geofueleu-3-vessel-journey.png)
