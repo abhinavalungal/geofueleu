@@ -4,6 +4,12 @@
 
 The source code is private. This repository describes the application.
 
+![Dashboard](screens/geofueleu-1-dashboard.png)
+
+## My role
+
+I worked on the application and its quarterly and annual reporting, helped consolidate the DNV, VPS and IMOS data, shaped the Fleet Ledger, Vessel Journey and pool-analysis workflows, and worked on period alignment, data checks and reporting outputs.
+
 ## The problem
 
 - Reporting data was spread across IMOS, DNV and VPS.
@@ -58,7 +64,6 @@ If the voyage download or cleaning step fails, the steps that depend on it are s
 
 Sensitive values are masked.
 
-![Dashboard](screens/geofueleu-1-dashboard.png)
 ![Fleet Ledger](screens/geofueleu-2-fleet-ledger.png)
 ![Vessel Journey](screens/geofueleu-3-vessel-journey.png)
 ![Pool positions](screens/geofueleu-4-pool-positions.png)
