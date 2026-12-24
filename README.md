@@ -37,7 +37,7 @@ flowchart LR
     X --> T["Transform: pandas"]
     T --> M["Build: voyage and leg tables"]
     B["DNV Veracity API"] --> L["Load: compare and upsert"]
-    C["Internal REST API: non-DNV vessels"] --> L
+    C["VPS figures: internal REST API, non-DNV vessels"] --> L
     M --> L
     L --> E[(PostgreSQL)]
     E --> R["Period and balance rules in the browser"]
@@ -50,13 +50,13 @@ flowchart LR
 |---|---|
 | **Extract** | Voyage and off-hire reports arrive as CSV over REST, with timeouts and retries, and are kept as timestamped snapshots. DNV data comes through OAuth 2.0 client credentials, 1,000 rows a page. Vessels outside DNV are fetched one by one, throttled |
 | **Transform** | pandas normalises headers, dates and numbers. A row missing a key field is flagged, not dropped |
-| **Load** | The live database schema is read at run time and columns are matched by name. Each row is compared on its business key (a leg is voyage, sequence and fuel type), then inserted, updated or skipped, in batches of 500. It retries on rate limits and server errors, and never deletes |
+| **Load** | The live database schema is read at run time and columns are matched by name. Each row is compared on its business key (a leg row is keyed on voyage, sequence and fuel type), then inserted, updated or skipped, in batches of 500. It retries on rate limits and server errors, and never deletes |
 | **Orchestrate** | Five steps, each in its own process. A failure skips the steps that depend on it, so stale data is never pushed. A run lock, a log per run and a status file show what happened |
 
 ### In the application
 
 - **Fast loading:** tables are read in parallel pages and checked against the row count, falling back to page-by-page reading if they do not add up.
-- **Legs are derived, not stored:** consecutive port calls become sea and port legs, and fuel burned comes from the change in fuel on board.
+- **Sea and port legs are derived:** consecutive port calls become sea and port legs, and fuel burned comes from the change in fuel on board.
 - **Audit trail:** manual corrections are appended, never overwritten, so a data refresh cannot erase them and every change keeps its author and time.
 
 ### Data rules
