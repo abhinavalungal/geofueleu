@@ -10,7 +10,13 @@ The source code is private. This repository describes the application.
 
 I worked on the application and its quarterly and annual reporting, helped consolidate the DNV, VPS and IMOS data, shaped the Fleet Ledger, Vessel Journey and pool-analysis workflows, and worked on period alignment, data checks and reporting outputs.
 
-**Skills used in this project:** Full-Stack Development · JavaScript · TypeScript (admin function) · Python (pandas) · REST API integration · SQL & Database Design (PostgreSQL) · Authentication & Authorization (admin roles, row-level security) · JWT · OAuth2
+### Skills used in this project
+
+| Area | Skills and where they show |
+|---|---|
+| **Backend** | ![Full-Stack Development](https://img.shields.io/badge/Full--Stack_Development-1f6feb?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-1f6feb?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-1f6feb?style=flat-square) ![Python](https://img.shields.io/badge/Python-1f6feb?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-1f6feb?style=flat-square) ![REST API Integration](https://img.shields.io/badge/REST_API_Integration-1f6feb?style=flat-square)<br>Web app, an admin function in TypeScript and a daily pipeline from Veslink and DNV Veracity |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f766e?style=flat-square) ![SQL & Database Design](https://img.shields.io/badge/SQL_%26_Database_Design-0f766e?style=flat-square)<br>Voyage tables on Supabase |
+| **Security** | ![Authentication & Authorization](https://img.shields.io/badge/Authentication_%26_Authorization-b45309?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-b45309?style=flat-square) ![OAuth2](https://img.shields.io/badge/OAuth2-b45309?style=flat-square)<br>Supabase sign-in, admin-only user management and row-level security |
 
 ## The problem
 
