@@ -1,6 +1,6 @@
 # GeoFuelEU
 
-**FuelEU Maritime compliance, assembled for you.** GeoFuelEU turns voyage data, DNV figures and VPS figures for vessels outside DNV into one view of where the fleet stands: balance, GHG intensity and penalty exposure, by vessel, period and pool.
+**Three data sources, one reporting app.** GeoFuelEU is a data pipeline and web app for FuelEU Maritime reporting. It turns voyage data, DNV figures and VPS figures for vessels outside DNV into one view of where the fleet stands: balance, GHG intensity and penalty exposure, by vessel, period and pool.
 
 The source code is private. This repository describes the application.
 
