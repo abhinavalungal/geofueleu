@@ -8,7 +8,7 @@ The source code is private. This repository describes the application.
 
 ## My role
 
-I worked on the application and its quarterly and annual reporting, helped consolidate the DNV, VPS and IMOS data, shaped the Fleet Ledger, Vessel Journey and pool-analysis workflows, and worked on period alignment, data checks and reporting outputs.
+I built the data pipeline that consolidates the DNV, VPS and IMOS data, and worked on the application and its quarterly and annual reporting. I also shaped the Fleet Ledger, Vessel Journey and pool-analysis workflows, and worked on period alignment, data checks and reporting outputs.
 
 ### Skills used in this project
 
